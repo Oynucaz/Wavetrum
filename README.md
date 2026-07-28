@@ -27,7 +27,7 @@ Create beautiful waveform videos for YouTube, podcasts, music videos and social 
 
 Purchase the latest version on Gumroad:
 
-[👉 https://9138438657690.gumroad.com/l/wavetrum?wanted=true
+[👉 https://9138438657690.gumroad.com/l/wavetrum
 
 ---
 
