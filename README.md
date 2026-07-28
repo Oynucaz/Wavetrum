@@ -6,39 +6,47 @@
 
 <p align="center">
 Fast Audio Waveform & Visualizer Generator for Windows
-</p># Wavetrum
+</p>
 
-Fast Audio Waveform & Visualizer Generator for Windows.
-
+<p align="center">
 Create beautiful waveform videos for YouTube, podcasts, music videos and social media in just a few clicks.
+</p>
 
 ---
 
-## Features
+## 🚀 Features
 
-- ⚡ Fast rendering
+- ⚡ Ultra-fast rendering
 - 🎵 Multiple waveform styles
 - 🎬 Transparent background export
-- 🖥️ Windows 10 & 11
-- 📹 1080p & 4K support
-- 🎨 Easy-to-use interface
+- 🖥️ Windows 10 & Windows 11
+- 📹 1080p, 1440p & 4K export
+- 🎨 Modern and easy-to-use interface
+- 🎚️ Audio spectrum & waveform visualization
+- 🎥 Perfect for YouTube, Podcasts, Music Videos and Social Media
 
 ---
 
-## Preview
+## 🖼️ Preview
 
-*(Screenshots will be added soon.)*
+The application interface is shown in the banner above.
+
+More screenshots and demo videos will be added soon.
 
 ---
 
-## Download
+## 💾 Download
 
 Purchase the latest version on Gumroad:
 
-[👉 https://9138438657690.gumroad.com/l/wavetrum
+👉 https://9138438657690.gumroad.com/l/wavetrum
 
 ---
 
-## License
+## 📄 License
 
-Commercial software. All rights reserved.
+Commercial software.
+
+Copyright © 2026 Oynucaz. All Rights Reserved.
+
+Redistribution, modification, reverse engineering, or resale is prohibited without written permission.
