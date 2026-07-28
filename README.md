@@ -1,4 +1,12 @@
-# Wavetrum
+<p align="center">
+  <img src="wavetrum%20bannerr.png" alt="Wavetrum Banner" width="100%">
+</p>
+
+<h1 align="center">Wavetrum</h1>
+
+<p align="center">
+Fast Audio Waveform & Visualizer Generator for Windows
+</p># Wavetrum
 
 Fast Audio Waveform & Visualizer Generator for Windows.
 
